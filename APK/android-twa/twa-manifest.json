@@ -1,0 +1,33 @@
+{
+  "packageId": "app.cineforge.studio",
+  "host": "ais-pre-2x5mkpy3l5bp2lgfje4odl-465092655847.us-west1.run.app",
+  "name": "CineForge Studio",
+  "launcherName": "CineForge",
+  "display": "standalone",
+  "themeColor": "#090A0D",
+  "themeColorDark": "#090A0D",
+  "navigationColor": "#090A0D",
+  "navigationColorDark": "#090A0D",
+  "backgroundColor": "#090A0D",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://ais-pre-2x5mkpy3l5bp2lgfje4odl-465092655847.us-west1.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-pre-2x5mkpy3l5bp2lgfje4odl-465092655847.us-west1.run.app/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "cineforge"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "orientation": "default",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": false
+    }
+  },
+  "enableSiteSettingsShortcut": "true",
+  "isChromeOSOnly": false,
+  "webManifestUrl": "https://ais-pre-2x5mkpy3l5bp2lgfje4odl-465092655847.us-west1.run.app/manifest.webmanifest"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CineForge Studio",
+  "description": "Estúdio profissional de geração de vídeos com IA, duração personalizada multi-cenas, controle cinematográfico e instalação direta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

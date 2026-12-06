@@ -1,0 +1,13 @@
+{
+  "appId": "app.cineforge.studio",
+  "appName": "CineForge Studio",
+  "webDir": "../dist",
+  "server": {
+    "url": "https://ais-pre-2x5mkpy3l5bp2lgfje4odl-465092655847.us-west1.run.app",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#090A0D"
+  }
+}
